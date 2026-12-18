@@ -1,0 +1,62 @@
+{
+  "version": "0.19.0",
+  "installedAt": "2026-12-18T21:25:14.398Z",
+  "namespace": "drawbore",
+  "skills": [
+    "brainstorm",
+    "discover",
+    "recall",
+    "frame",
+    "record",
+    "review",
+    "init-project",
+    "release"
+  ],
+  "locations": [
+    ".omp"
+  ],
+  "notebook": ".drawbore",
+  "instructions": [
+    "AGENTS.md"
+  ],
+  "existedBefore": [
+    "AGENTS.md"
+  ],
+  "skillsByLocation": {
+    ".omp": [
+      "brainstorm",
+      "discover",
+      "recall",
+      "frame",
+      "record",
+      "review",
+      "init-project",
+      "release"
+    ]
+  },
+  "skillSelectionByLocation": {
+    ".omp": "full"
+  },
+  "skillHashes": {
+    ".omp": {
+      "skills/brainstorm/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/brainstorm/SKILL.md": "15708d7d7d5dd5c1196d98a5685cdeb75842908b3b50087fab7b9209d4da95bf",
+      "skills/discover/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/discover/SKILL.md": "e5ac51f21cf7a8c59f22fb1e3d286fcb55b4ca1140dee79d0e11c75d5815cad8",
+      "skills/recall/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/recall/SKILL.md": "5fbc461004c0362d51c7b354adfce9e9445159c82e10e799f70f36e7cb725c01",
+      "skills/frame/references/change-brief.md": "b40afcecedae6f041ac8bf9a163ca154c5329a5c1524a84f29633b056eac089a",
+      "skills/frame/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/frame/SKILL.md": "47c68f9f4e1aa92fcc04fd62946182a816e02e0a073621cf333ef2a275670b09",
+      "skills/record/references/artifact-formats.md": "4904ce4ab7d2ae3e6054cbc7c29dbcb7062bfb206b1a311ae1af41ece30556a4",
+      "skills/record/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/record/SKILL.md": "7bc0ca1275118daffd563cf245abf33c6938fc19ad798039febbbb51bb4b258d",
+      "skills/review/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/review/SKILL.md": "ce73ad3729509e784c8976c86f29cc676395b25c4742c8466c9e6ea3449c6176",
+      "skills/init-project/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/init-project/SKILL.md": "1f646c80010d8bc8863c610013ee23f4ebf213144772604f0f715ebe999060e2",
+      "skills/release/references/questions.md": "ab03f989ddae33a61cda01178bfe613c235b709f1a99c8e55a53dc0a057bc1e3",
+      "skills/release/SKILL.md": "22fb934145b4133de2681412c8bb548f5cfb8f668dfbe18bec23703fc1f44938"
+    }
+  }
+}
