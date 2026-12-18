@@ -33,7 +33,7 @@ const expectedFiles = [
 ];
 
 assert.equal(manifest.packageVersion, packageMetadata.version);
-assert.equal(manifest.generator, 'bun x clean-css-cli@latest');
+assert.equal(manifest.generator, 'bunx clean-css-cli@latest');
 assert.deepEqual(Object.keys(manifest.toolchain).sort(), [
   'cleanCss',
   'cleanCssCli',

@@ -170,7 +170,7 @@ function generate({ sourceDir, outputDir, manifestPath, packagePath }) {
     }
 
     const manifest = {
-      generator: 'bun x clean-css-cli@latest',
+      generator: 'bunx clean-css-cli@latest',
       toolchain,
       options: { level: 2 },
       packageVersion: packageMetadata.version,
